@@ -34,8 +34,11 @@ This enables remote debugging e.g. physical access to the device running this se
 - Firebase is used to store all text OCR'd by this service
 
 The steps below explain how to setup these integrations.
-**NOTE**: The service works correctly also without these integrations.
-You do not need to necessarily perform the steps below if the integrations are not needed.
+
+> **NOTE**:
+> The service works correctly also without these integrations.
+> 
+> All steps below are not needed if the integrations are not needed.
 
 ### 1. Firebase and Android 
 To enable storing crashes to Firebase Analytics & Crashlytics, follow these instructions 
