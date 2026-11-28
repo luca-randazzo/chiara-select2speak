@@ -2,12 +2,12 @@
 "chiara-select2speak" is an Android accessibility service that allows to read aloud text displayed on the screen, to ease access for users with reading difficulties.
 
 Users can select an area on the screen and the service will read aloud the text inside it.
-Demo video: [here](https://youtu.be/mUp831sS0lo).
+> Demo video: [here](https://youtu.be/mUp831sS0lo).
 
-Functioning:
+**Functioning**:
 - The user activates the service from the Android device Accessibility Settings
-- Once active, a "Play" button is shown on top of any viable content on the screen
-- When user presses the "Play" button, the service takes a screenshot of the whole screen
+- Once active, a "Play" button is shown on top of any visible content on the screen
+- When user presses the "Play" button, the service screenshots the whole screen
 - The user can then:
   - drag their finger on the screen, to draw a selection rectangle around the area of interest
   - touch on one point on the screen, to select a point around which there is text of interest
@@ -27,6 +27,8 @@ This service is inspired by the [Android Select to Speak](https://support.google
 This service was successfully tested under:
 - Galaxy Tab S7 FE [SM-T733]
 - Android: v14
+
+The service can be directly installed by downloading the .apk file from the GitHub "Releases" section of this repo.
 
 ## Integrations
 - Firebase Analytics & Crashlytics are used to store execution errors on Firebase.
